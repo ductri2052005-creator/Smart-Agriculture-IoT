@@ -33,7 +33,13 @@ Dự án đã được thiết lập sẵn để mô phỏng hoàn chỉnh mà k
 
 ## 📌 Lưu ý
 - Đảm bảo máy tính có kết nối Internet ổn định để ESP32 trong Wokwi có thể giao tiếp được với Firebase và ThingSpeak.
-- Dự án này là bài tập môn Thực tập IoT. Mọi thắc mắc vui lòng liên hệ sinh viên thực hiện.
+- Dự án này là bài tập môn Thực tập IoT.
 
 ---
+## 👨‍🎓 Thông tin thực hiện
+- **Sinh viên thực hiện:** 
+  - Nguyễn Đức Trí - 23161202
+  - Suntiphap Souphaphone - 23161L01
+- **Giảng viên hướng dẫn:** TS. Trương Quang Phúc
+
 *Dự án được xây dựng với ❤️ bằng PlatformIO, Wokwi, và Firebase.*

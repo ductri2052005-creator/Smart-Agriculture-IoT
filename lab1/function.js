@@ -1,12 +1,12 @@
 var firebaseConfig = {
-    apiKey: "AIzaSyC4uuRw8xmMqtEJgmTmtyjkFbHbuLfbEkI",
-    authDomain: "smartagri-65587.firebaseapp.com",
-    databaseURL: "https://smartagri-65587-default-rtdb.firebaseio.com",
-    projectId: "smartagri-65587",
-    storageBucket: "smartagri-65587.firebasestorage.app",
-    messagingSenderId: "746540378368",
-    appId: "1:746540378368:web:a85007fb59abc773c8abe5",
-    measurementId: "G-3GFGYR3E4P"
+    apiKey: "AIzaSyCwvV2Lfx7NU8iz--kIo1TSdN1dc1Au6as",
+    authDomain: "smart-agriculture-ea544.firebaseapp.com",
+    databaseURL: "https://smart-agriculture-ea544-default-rtdb.firebaseio.com",
+    projectId: "smart-agriculture-ea544",
+    storageBucket: "smart-agriculture-ea544.firebasestorage.app",
+    messagingSenderId: "1075750565138",
+    appId: "1:1075750565138:web:5a07141936a1f26031efcb",
+    measurementId: "G-5RL5PHVVX5"
 };
 
 if (!firebase.apps.length) { firebase.initializeApp(firebaseConfig); }

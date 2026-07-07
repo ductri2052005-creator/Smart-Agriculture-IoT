@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "author": "Tri Nguyen",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-led",
+      "id": "led_pump1",
+      "top": -42,
+      "left": 138.2,
+      "attrs": { "color": "blue", "label": "Pump" }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led_fan1",
+      "top": -42,
+      "left": 215,
+      "attrs": { "color": "green", "label": "Fan" }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led_light1",
+      "top": -42,
+      "left": 290,
+      "attrs": { "color": "yellow", "label": "Light" }
+    },
+    { "type": "wokwi-potentiometer", "id": "pot1", "top": 209.9, "left": 143.8, "attrs": {} },
+    { "type": "wokwi-dht22", "id": "dht1", "top": 19.5, "left": 360, "attrs": {} },
+    {
+      "type": "wokwi-resistor",
+      "id": "r1",
+      "top": 62.4,
+      "left": 162.65,
+      "rotate": 90,
+      "attrs": { "value": "220" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r2",
+      "top": 62.4,
+      "left": 229.85,
+      "rotate": 90,
+      "attrs": { "value": "220" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r3",
+      "top": 62.4,
+      "left": 305,
+      "rotate": 90,
+      "attrs": { "value": "220" }
+    },
+    { "type": "wokwi-esp32-devkit-v1", "id": "esp1", "top": 4.7, "left": 4.6, "attrs": {} },
+    { "type": "wokwi-dip-switch-8", "id": "sw1", "top": 150.3, "left": -142.5, "attrs": {} }
+  ],
+  "connections": [
+    [ "esp1:TX0", "$serialMonitor:RX", "", [] ],
+    [ "esp1:RX0", "$serialMonitor:TX", "", [] ],
+    [ "r1:1", "led_pump1:A", "blue", [ "h0", "v-38.4" ] ],
+    [ "esp1:D2", "r1:2", "blue", [ "h86.1", "v-37.9" ] ],
+    [ "r2:1", "led_fan1:A", "green", [ "h0", "v-38.4" ] ],
+    [ "esp1:D4", "r2:2", "green", [ "h0" ] ],
+    [ "r3:1", "led_light1:A", "yellow", [ "h0", "v-38.4" ] ],
+    [ "esp1:D5", "r3:2", "yellow", [ "h0" ] ],
+    [ "esp1:GND.2", "led_pump1:C", "black", [ "h-48", "v-163.3" ] ],
+    [ "led_pump1:C", "led_fan1:C", "black", [ "h-38", "v-48", "h86.4", "v48" ] ],
+    [ "led_fan1:C", "led_light1:C", "black", [ "h-28.4", "v-48", "h65.4", "v48" ] ],
+    [ "dht1:SDA", "esp1:D15", "cyan", [ "v0" ] ],
+    [ "dht1:VCC", "esp1:3V3", "red", [ "v0" ] ],
+    [ "dht1:GND", "esp1:GND.1", "black", [ "v0" ] ],
+    [ "sw1:1a", "esp1:GND.3", "black", [ "v0" ] ],
+    [ "sw1:2a", "esp1:GND.3", "black", [ "v0" ] ],
+    [ "sw1:1b", "esp1:D12", "orange", [ "v0" ] ],
+    [ "sw1:2b", "esp1:D14", "orange", [ "v0" ] ],
+    [ "sw1:2a", "sw1:1a", "black", [ "v0" ] ],
+    [ "esp1:GND.2", "sw1:1a", "black", [ "h-48", "v76.7", "h-96" ] ],
+    [ "pot1:GND", "esp1:GND.2", "black", [ "v19.2", "h-211.2", "v-143.9" ] ],
+    [ "esp1:D34", "pot1:SIG", "green", [ "h-28.8", "v268.6", "h201.6", "v-9.6" ] ],
+    [ "pot1:VCC", "esp1:3V3", "red", [ "v48", "h47.2", "v-163.2" ] ]
+  ],
+  "dependencies": {}
+}
